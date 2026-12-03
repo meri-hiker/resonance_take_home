@@ -1,0 +1,34 @@
+# --- Data (not committed) ---
+# Keep the Data folder itself, ignore everything inside it.
+Resonance - graduate preparation data/Data/*
+!Resonance - graduate preparation data/Data/.gitkeep
+# Output generated from the data
+Resonance - graduate preparation data/claim_processing_results.csv
+
+# --- Task documents supplied by Resonance (not committed) ---
+Resonance - graduate preparation exercise.docx
+Resonance - graduate preparation exercise - setup and guidance.pdf
+Resonance - graduate preparation data/payers/
+
+# --- Secrets ---
+API_Key.txt
+**/API_Key.txt
+.env
+.env.*
+
+# --- Python virtual environment ---
+.resonance_venv/
+.venv/
+venv/
+
+# --- Python / Jupyter ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.ipython/
+
+# --- OS / editor ---
+.DS_Store
+~$*
+.vscode/
+.idea/
