@@ -1,0 +1,2257 @@
+{
+  "CG0001": {
+    "caregiver_id": "CG0001",
+    "name": "Damien Okafor",
+    "role": "Attendant Care Worker",
+    "years_experience": 7,
+    "languages": [
+      "English",
+      "Igbo"
+    ],
+    "specialties": [
+      "Mobility support",
+      "Daily living assistance",
+      "Companionship"
+    ],
+    "bio": "Damien brings a calm, reassuring presence to every home visit, helping clients maintain their independence with dignity and personalized attention."
+  },
+  "CG0002": {
+    "caregiver_id": "CG0002",
+    "name": "Lucía Fernández-Reyes",
+    "role": "Respite Care Aide",
+    "years_experience": 7,
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "specialties": [
+      "Family caregiver relief",
+      "Companionship",
+      "Light housekeeping"
+    ],
+    "bio": "Lucía is dedicated to providing families with dependable respite support, ensuring loved ones receive compassionate and attentive care in their absence."
+  },
+  "CG0003": {
+    "caregiver_id": "CG0003",
+    "name": "Yuki Tanaka",
+    "role": "Attendant Care Worker",
+    "years_experience": 4,
+    "languages": [
+      "English",
+      "Japanese"
+    ],
+    "specialties": [
+      "Daily living assistance",
+      "Meal preparation",
+      "Companionship"
+    ],
+    "bio": "Yuki creates a comfortable and supportive environment for each client, focusing on respectful care that honors individual routines and preferences."
+  },
+  "CG0004": {
+    "caregiver_id": "CG0004",
+    "name": "Marcus Tremblay",
+    "role": "Personal Care Aide",
+    "years_experience": 8,
+    "languages": [
+      "English",
+      "French"
+    ],
+    "specialties": [
+      "Personal hygiene assistance",
+      "Medication reminders",
+      "Mobility support"
+    ],
+    "bio": "Marcus combines years of hands-on experience with a genuinely caring nature, helping clients navigate daily routines with confidence and comfort."
+  },
+  "CG0005": {
+    "caregiver_id": "CG0005",
+    "name": "Amara Diallo",
+    "role": "Attendant Care Worker",
+    "years_experience": 7,
+    "languages": [
+      "English",
+      "French",
+      "Wolof"
+    ],
+    "specialties": [
+      "Mobility support",
+      "Daily living assistance",
+      "Personal hygiene assistance"
+    ],
+    "bio": "Amara is known for her gentle, patient approach and her ability to build trusting relationships with clients from all walks of life."
+  },
+  "CG0006": {
+    "caregiver_id": "CG0006",
+    "name": "Rajesh Kapoor",
+    "role": "Personal Care Aide",
+    "years_experience": 11,
+    "languages": [
+      "English",
+      "Hindi",
+      "Punjabi"
+    ],
+    "specialties": [
+      "Personal hygiene assistance",
+      "Medication reminders",
+      "Chronic condition support"
+    ],
+    "bio": "Rajesh is a seasoned caregiver who brings warmth and professionalism to every interaction, ensuring clients feel safe and genuinely cared for."
+  },
+  "CG0007": {
+    "caregiver_id": "CG0007",
+    "name": "Elena Voronova",
+    "role": "Personal Care Aide",
+    "years_experience": 12,
+    "languages": [
+      "English",
+      "Russian"
+    ],
+    "specialties": [
+      "Personal hygiene assistance",
+      "Mobility support",
+      "Medication reminders"
+    ],
+    "bio": "Elena's extensive experience and nurturing demeanor make her a trusted partner for clients seeking reliable, high-quality personal care at home."
+  },
+  "CG0008": {
+    "caregiver_id": "CG0008",
+    "name": "Fatima Al-Rashidi",
+    "role": "Respite Care Aide",
+    "years_experience": 10,
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "specialties": [
+      "Family caregiver relief",
+      "Companionship",
+      "Meal preparation"
+    ],
+    "bio": "Fatima offers compassionate respite care with a focus on creating a peaceful, supportive atmosphere that puts both clients and families at ease."
+  },
+  "CG0009": {
+    "caregiver_id": "CG0009",
+    "name": "Carlos Medina",
+    "role": "Personal Care Aide",
+    "years_experience": 8,
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "specialties": [
+      "Personal hygiene assistance",
+      "Medication reminders",
+      "Mobility support"
+    ],
+    "bio": "Carlos approaches every client relationship with empathy and dedication, tailoring his care to meet individual needs with skill and respect."
+  },
+  "CG0010": {
+    "caregiver_id": "CG0010",
+    "name": "Nadia Kowalski",
+    "role": "Attendant Care Worker",
+    "years_experience": 5,
+    "languages": [
+      "English",
+      "Polish"
+    ],
+    "specialties": [
+      "Daily living assistance",
+      "Light housekeeping",
+      "Companionship"
+    ],
+    "bio": "Nadia's cheerful energy and dependable nature brighten each visit, helping clients feel comfortable and supported throughout their daily activities."
+  },
+  "CG0011": {
+    "caregiver_id": "CG0011",
+    "name": "David Achebe",
+    "role": "Personal Care Aide",
+    "years_experience": 9,
+    "languages": [
+      "English"
+    ],
+    "specialties": [
+      "Personal hygiene assistance",
+      "Chronic condition support",
+      "Medication reminders"
+    ],
+    "bio": "David is a compassionate professional who takes pride in delivering thorough, attentive personal care that helps clients thrive in their own homes."
+  },
+  "CG0012": {
+    "caregiver_id": "CG0012",
+    "name": "Minh-Thu Nguyen",
+    "role": "Respite Care Aide",
+    "years_experience": 8,
+    "languages": [
+      "English",
+      "Vietnamese"
+    ],
+    "specialties": [
+      "Family caregiver relief",
+      "Companionship",
+      "Light housekeeping"
+    ],
+    "bio": "Minh-Thu provides thoughtful, reliable respite care, allowing family caregivers to rest while knowing their loved ones are in excellent hands."
+  },
+  "CG0013": {
+    "caregiver_id": "CG0013",
+    "name": "Sophie Beaumont",
+    "role": "Respite Care Aide",
+    "years_experience": 6,
+    "languages": [
+      "English",
+      "French"
+    ],
+    "specialties": [
+      "Family caregiver relief",
+      "Companionship",
+      "Meal preparation"
+    ],
+    "bio": "Sophie brings a warm smile and professional dedication to every home, creating a soothing presence that families and clients truly appreciate."
+  },
+  "CG0014": {
+    "caregiver_id": "CG0014",
+    "name": "Kwame Mensah",
+    "role": "Respite Care Aide",
+    "years_experience": 7,
+    "languages": [
+      "English",
+      "Twi"
+    ],
+    "specialties": [
+      "Family caregiver relief",
+      "Medication reminders",
+      "Companionship"
+    ],
+    "bio": "Kwame is a dependable caregiver whose calm temperament and genuine kindness help clients feel relaxed and well cared for during every visit."
+  },
+  "CG0015": {
+    "caregiver_id": "CG0015",
+    "name": "Maria Santos-Cruz",
+    "role": "Respite Care Aide",
+    "years_experience": 10,
+    "languages": [
+      "English",
+      "Portuguese",
+      "Spanish"
+    ],
+    "specialties": [
+      "Family caregiver relief",
+      "Mobility support",
+      "Companionship"
+    ],
+    "bio": "Maria's decade of caregiving experience and multilingual abilities allow her to connect deeply with diverse clients and their families."
+  },
+  "CG0016": {
+    "caregiver_id": "CG0016",
+    "name": "Jin-Soo Park",
+    "role": "Attendant Care Worker",
+    "years_experience": 5,
+    "languages": [
+      "English",
+      "Korean"
+    ],
+    "specialties": [
+      "Daily living assistance",
+      "Mobility support",
+      "Light housekeeping"
+    ],
+    "bio": "Jin-Soo is an attentive and resourceful attendant care worker who helps clients maintain their routines with patience and genuine enthusiasm."
+  },
+  "CG0017": {
+    "caregiver_id": "CG0017",
+    "name": "Olga Petrov",
+    "role": "Attendant Care Worker",
+    "years_experience": 9,
+    "languages": [
+      "English",
+      "Russian",
+      "Ukrainian"
+    ],
+    "specialties": [
+      "Daily living assistance",
+      "Mobility support",
+      "Companionship"
+    ],
+    "bio": "Olga's steady, caring approach and years of experience make her a valued attendant care worker who consistently puts her clients first."
+  },
+  "CG0018": {
+    "caregiver_id": "CG0018",
+    "name": "Hassan Jibril",
+    "role": "Respite Care Aide",
+    "years_experience": 6,
+    "languages": [
+      "English",
+      "Somali",
+      "Arabic"
+    ],
+    "specialties": [
+      "Family caregiver relief",
+      "Companionship",
+      "Meal preparation"
+    ],
+    "bio": "Hassan provides compassionate respite care rooted in cultural sensitivity, ensuring every client feels understood, respected, and genuinely supported at home."
+  },
+  "CG0019": {
+    "caregiver_id": "CG0019",
+    "name": "Catherine Moreau",
+    "role": "Personal Care Aide",
+    "years_experience": 6,
+    "languages": [
+      "English",
+      "French"
+    ],
+    "specialties": [
+      "Personal hygiene assistance",
+      "Medication reminders",
+      "Companionship"
+    ],
+    "bio": "Catherine is a thoughtful caregiver who listens closely to each client's needs and delivers personalized care with warmth and professionalism."
+  },
+  "CG0020": {
+    "caregiver_id": "CG0020",
+    "name": "Priya Sharma",
+    "role": "Respite Care Aide",
+    "years_experience": 6,
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "specialties": [
+      "Family caregiver relief",
+      "Companionship",
+      "Light housekeeping"
+    ],
+    "bio": "Priya's gentle nature and reliable work ethic bring comfort to families, knowing their loved ones receive attentive and heartfelt care."
+  },
+  "CG0021": {
+    "caregiver_id": "CG0021",
+    "name": "Marisol Delgado",
+    "role": "Personal Care Aide",
+    "years_experience": 8,
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "specialties": [
+      "Bathing and grooming assistance",
+      "Medication reminders",
+      "Respite support"
+    ],
+    "bio": "Marisol is a compassionate caregiver who takes pride in helping clients maintain their dignity and independence through attentive, personalized daily care."
+  },
+  "CG0022": {
+    "caregiver_id": "CG0022",
+    "name": "Kwame Asante",
+    "role": "Attendant Care Worker",
+    "years_experience": 6,
+    "languages": [
+      "English",
+      "Twi"
+    ],
+    "specialties": [
+      "Daily living assistance",
+      "Companionship",
+      "Light housekeeping"
+    ],
+    "bio": "Kwame brings a calm, reassuring presence to every home he visits, ensuring clients feel comfortable and well cared for throughout the day."
+  },
+  "CG0023": {
+    "caregiver_id": "CG0023",
+    "name": "Linh Nguyen",
+    "role": "Attendant Care Worker",
+    "years_experience": 8,
+    "languages": [
+      "English",
+      "Vietnamese"
+    ],
+    "specialties": [
+      "Mobility support",
+      "Meal preparation",
+      "Respite care"
+    ],
+    "bio": "Linh is dedicated to providing thoughtful, reliable attendant care that allows families to feel confident their loved ones are in excellent hands."
+  },
+  "CG0024": {
+    "caregiver_id": "CG0024",
+    "name": "Fatima Al-Rashid",
+    "role": "Attendant Care Worker",
+    "years_experience": 9,
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "specialties": [
+      "Personal hygiene support",
+      "Respite care",
+      "Companionship"
+    ],
+    "bio": "Fatima offers a balanced approach to caregiving, seamlessly blending personal care, respite, and attendant services tailored to each client's unique needs."
+  },
+  "CG0025": {
+    "caregiver_id": "CG0025",
+    "name": "Derek Chamberlain",
+    "role": "Personal Care Aide",
+    "years_experience": 9,
+    "languages": [
+      "English"
+    ],
+    "specialties": [
+      "Bathing and dressing assistance",
+      "Medication reminders",
+      "Mobility support"
+    ],
+    "bio": "Derek is a dependable caregiver known for his patience and skill in helping clients navigate daily routines with comfort and confidence."
+  },
+  "CG0026": {
+    "caregiver_id": "CG0026",
+    "name": "Kenji Murakami",
+    "role": "Respite Care Aide",
+    "years_experience": 5,
+    "languages": [
+      "English",
+      "Japanese"
+    ],
+    "specialties": [
+      "Respite support",
+      "Companionship",
+      "Light housekeeping"
+    ],
+    "bio": "Kenji is a dependable respite care aide who provides meaningful companionship, light housekeeping, and reliable respite support to give families well-deserved peace of mind."
+  },
+  "CG0027": {
+    "caregiver_id": "CG0027",
+    "name": "Amara Okafor",
+    "role": "Personal Care Aide",
+    "years_experience": 7,
+    "languages": [
+      "English",
+      "Igbo"
+    ],
+    "specialties": [
+      "Personal hygiene assistance",
+      "Meal preparation",
+      "Medication reminders"
+    ],
+    "bio": "Amara combines professional expertise with genuine warmth, creating a supportive environment where clients feel respected and empowered in their own homes."
+  },
+  "CG0028": {
+    "caregiver_id": "CG0028",
+    "name": "Elena Petrovna",
+    "role": "Respite Care Aide",
+    "years_experience": 9,
+    "languages": [
+      "English",
+      "Russian"
+    ],
+    "specialties": [
+      "Respite care",
+      "Emotional support",
+      "Safety monitoring"
+    ],
+    "bio": "Elena is a skilled respite care provider who builds trusting relationships with families, ensuring seamless and comforting transitions for every client she serves."
+  },
+  "CG0029": {
+    "caregiver_id": "CG0029",
+    "name": "Marcus Beaumont",
+    "role": "Personal Care Aide",
+    "years_experience": 7,
+    "languages": [
+      "English",
+      "French"
+    ],
+    "specialties": [
+      "Grooming and hygiene support",
+      "Mobility assistance",
+      "Companionship"
+    ],
+    "bio": "Marcus is a gentle and reliable caregiver whose dedication to personal care helps clients feel dignified, comfortable, and supported every single day."
+  },
+  "CG0030": {
+    "caregiver_id": "CG0030",
+    "name": "Arjun Deshmukh",
+    "role": "Attendant Care Worker",
+    "years_experience": 4,
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "specialties": [
+      "Daily living assistance",
+      "Meal preparation",
+      "Companionship"
+    ],
+    "bio": "Arjun is a compassionate attendant care worker who excels at daily living assistance, thoughtful meal preparation, and genuine companionship that brightens each client's day."
+  },
+  "CG0031": {
+    "caregiver_id": "CG0031",
+    "name": "Colleen O'Brien",
+    "role": "Respite Care Aide",
+    "years_experience": 5,
+    "languages": [
+      "English"
+    ],
+    "specialties": [
+      "Respite support",
+      "Emotional companionship",
+      "Light housekeeping"
+    ],
+    "bio": "Colleen is a caring and attentive aide who provides families with dependable respite services, always treating clients with kindness and genuine respect."
+  },
+  "CG0032": {
+    "caregiver_id": "CG0032",
+    "name": "Santiago Morales",
+    "role": "Personal Care Aide",
+    "years_experience": 8,
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "specialties": [
+      "Bathing and dressing assistance",
+      "Mobility support",
+      "Medication reminders"
+    ],
+    "bio": "Santiago is a versatile caregiver whose calm demeanor and professional skill set make him a trusted partner for clients with diverse care needs."
+  },
+  "CG0033": {
+    "caregiver_id": "CG0033",
+    "name": "Magdalena Wiśniewska",
+    "role": "Personal Care Aide",
+    "years_experience": 9,
+    "languages": [
+      "English",
+      "Polish"
+    ],
+    "specialties": [
+      "Personal hygiene support",
+      "Companionship",
+      "Safety monitoring"
+    ],
+    "bio": "Magdalena is a dedicated personal care aide skilled in personal hygiene support, safety monitoring, and heartfelt companionship that helps clients feel comfortable and secure."
+  },
+  "CG0034": {
+    "caregiver_id": "CG0034",
+    "name": "Tariq Hassan",
+    "role": "Attendant Care Worker",
+    "years_experience": 10,
+    "languages": [
+      "English",
+      "Urdu",
+      "Arabic"
+    ],
+    "specialties": [
+      "Attendant care",
+      "Respite support",
+      "Mobility assistance"
+    ],
+    "bio": "Tariq is a seasoned attendant care worker whose multicultural background and compassionate nature allow him to connect meaningfully with a wide range of clients."
+  },
+  "CG0035": {
+    "caregiver_id": "CG0035",
+    "name": "Ingrid Svensson",
+    "role": "Attendant Care Worker",
+    "years_experience": 9,
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "specialties": [
+      "Daily living support",
+      "Respite care",
+      "Light housekeeping"
+    ],
+    "bio": "Ingrid is a thoughtful and experienced caregiver who excels at creating structured, comforting routines that help clients thrive in their home environment."
+  },
+  "CG0036": {
+    "caregiver_id": "CG0036",
+    "name": "Darnell Washington",
+    "role": "Attendant Care Worker",
+    "years_experience": 8,
+    "languages": [
+      "English"
+    ],
+    "specialties": [
+      "Attendant care",
+      "Meal preparation",
+      "Companionship"
+    ],
+    "bio": "Darnell is a dedicated attendant care worker who goes above and beyond to ensure every client feels comfortable, respected, and genuinely cared for."
+  },
+  "CG0037": {
+    "caregiver_id": "CG0037",
+    "name": "Mei-Ling Chen",
+    "role": "Attendant Care Worker",
+    "years_experience": 5,
+    "languages": [
+      "English",
+      "Mandarin"
+    ],
+    "specialties": [
+      "Daily living assistance",
+      "Companionship",
+      "Personal care support"
+    ],
+    "bio": "Mei-Ling is a warm and patient caregiver who brings attentive, culturally sensitive care to every client she has the privilege of serving."
+  },
+  "CG0038": {
+    "caregiver_id": "CG0038",
+    "name": "Gabriela Ferreira",
+    "role": "Respite Care Aide",
+    "years_experience": 7,
+    "languages": [
+      "English",
+      "Portuguese"
+    ],
+    "specialties": [
+      "Respite care",
+      "Emotional support",
+      "Medication reminders"
+    ],
+    "bio": "Gabriela provides compassionate respite care that families can rely on, bringing positivity and professionalism to every home she enters."
+  },
+  "CG0039": {
+    "caregiver_id": "CG0039",
+    "name": "Viktor Kravchenko",
+    "role": "Attendant Care Worker",
+    "years_experience": 6,
+    "languages": [
+      "English",
+      "Ukrainian"
+    ],
+    "specialties": [
+      "Attendant care",
+      "Mobility support",
+      "Safety monitoring"
+    ],
+    "bio": "Viktor is a reliable and observant attendant care worker committed to helping clients maintain their independence and feel secure in their daily lives."
+  },
+  "CG0040": {
+    "caregiver_id": "CG0040",
+    "name": "Josephine Achille",
+    "role": "Personal Care Aide",
+    "years_experience": 14,
+    "languages": [
+      "English",
+      "French",
+      "Haitian Creole"
+    ],
+    "specialties": [
+      "Bathing and grooming assistance",
+      "Medication reminders",
+      "Mobility support"
+    ],
+    "bio": "Josephine is a highly experienced and deeply compassionate caregiver whose extensive background ensures every client receives outstanding, personalized care with warmth and expertise."
+  },
+  "CG0041": {
+    "caregiver_id": "CG0041",
+    "name": "Kwame Osei-Bonsu",
+    "role": "Attendant Care Worker",
+    "years_experience": 4,
+    "languages": [
+      "English"
+    ],
+    "specialties": [
+      "Daily living assistance",
+      "Mobility support",
+      "Companionship"
+    ],
+    "bio": "Kwame is a compassionate attendant care worker who brings patience and dependability to every home visit, ensuring clients feel safe and supported."
+  },
+  "CG0042": {
+    "caregiver_id": "CG0042",
+    "name": "Lucia Ferreira-Santos",
+    "role": "Personal Care Aide",
+    "years_experience": 7,
+    "languages": [
+      "English",
+      "Portuguese"
+    ],
+    "specialties": [
+      "Personal hygiene assistance",
+      "Medication reminders",
+      "Meal preparation"
+    ],
+    "bio": "Lucia combines years of hands-on experience with a gentle approach, helping clients maintain their independence and dignity in the comfort of home."
+  },
+  "CG0043": {
+    "caregiver_id": "CG0043",
+    "name": "Sakura Nishimura",
+    "role": "Respite Care Aide",
+    "years_experience": 4,
+    "languages": [
+      "English",
+      "Japanese"
+    ],
+    "specialties": [
+      "Family caregiver relief",
+      "Companionship",
+      "Light housekeeping"
+    ],
+    "bio": "Sakura is a caring respite care aide who provides family caregiver relief, warm companionship, and light housekeeping so loved ones can recharge with confidence."
+  },
+  "CG0044": {
+    "caregiver_id": "CG0044",
+    "name": "Marcus Lindström",
+    "role": "Personal Care Aide",
+    "years_experience": 7,
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "specialties": [
+      "Bathing and grooming",
+      "Mobility support",
+      "Medication reminders"
+    ],
+    "bio": "Marcus is a skilled personal care aide known for his calm demeanor and consistent dedication to improving the daily well-being of each client."
+  },
+  "CG0045": {
+    "caregiver_id": "CG0045",
+    "name": "Étienne Lafleur",
+    "role": "Attendant Care Worker",
+    "years_experience": 3,
+    "languages": [
+      "English",
+      "French"
+    ],
+    "specialties": [
+      "Daily living assistance",
+      "Companionship",
+      "Errand support"
+    ],
+    "bio": "Étienne is a reliable attendant care worker who supports clients with daily living tasks, errand assistance, and friendly companionship that fosters independence and comfort."
+  },
+  "CG0046": {
+    "caregiver_id": "CG0046",
+    "name": "Nadia Petrov",
+    "role": "Attendant Care Worker",
+    "years_experience": 7,
+    "languages": [
+      "English",
+      "Russian"
+    ],
+    "specialties": [
+      "Mobility support",
+      "Safety monitoring",
+      "Companionship"
+    ],
+    "bio": "Nadia is a devoted attendant care worker who prioritizes safety and comfort, building trusting relationships that make each client feel truly valued."
+  },
+  "CG0047": {
+    "caregiver_id": "CG0047",
+    "name": "Javier Morales-Cruz",
+    "role": "Attendant Care Worker",
+    "years_experience": 9,
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "specialties": [
+      "Daily living assistance",
+      "Respite support",
+      "Meal preparation"
+    ],
+    "bio": "Javier's extensive experience and bilingual abilities allow him to connect deeply with clients, delivering dependable and compassionate attendant care every visit."
+  },
+  "CG0048": {
+    "caregiver_id": "CG0048",
+    "name": "Fatimah Al-Rashid",
+    "role": "Respite Care Aide",
+    "years_experience": 8,
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "specialties": [
+      "Family caregiver relief",
+      "Personal hygiene assistance",
+      "Emotional support"
+    ],
+    "bio": "Fatimah is a seasoned respite care aide who provides families with trusted relief while ensuring clients receive kind and attentive personal support."
+  },
+  "CG0049": {
+    "caregiver_id": "CG0049",
+    "name": "Dmitri Volkov",
+    "role": "Attendant Care Worker",
+    "years_experience": 8,
+    "languages": [
+      "English",
+      "Russian",
+      "Ukrainian"
+    ],
+    "specialties": [
+      "Mobility support",
+      "Safety monitoring",
+      "Light housekeeping"
+    ],
+    "bio": "Dmitri is a reliable attendant care worker with a strong commitment to client safety, bringing multilingual communication skills and genuine compassion to every home."
+  },
+  "CG0050": {
+    "caregiver_id": "CG0050",
+    "name": "Priya Chakraborty",
+    "role": "Respite Care Aide",
+    "years_experience": 6,
+    "languages": [
+      "English",
+      "Hindi",
+      "Bengali"
+    ],
+    "specialties": [
+      "Family caregiver relief",
+      "Companionship",
+      "Medication reminders"
+    ],
+    "bio": "Priya offers warm, culturally sensitive respite care that gives families confidence and comfort, knowing their loved ones are in truly capable hands."
+  },
+  "CG0051": {
+    "caregiver_id": "CG0051",
+    "name": "Nasser Al-Farsi",
+    "role": "Personal Care Aide",
+    "years_experience": 7,
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "specialties": [
+      "Bathing and grooming",
+      "Meal preparation",
+      "Mobility support"
+    ],
+    "bio": "Nasser is a skilled personal care aide who provides attentive bathing and grooming assistance, nutritious meal preparation, and dependable mobility support with genuine compassion."
+  },
+  "CG0052": {
+    "caregiver_id": "CG0052",
+    "name": "Gabrielle Moreau",
+    "role": "Respite Care Aide",
+    "years_experience": 11,
+    "languages": [
+      "English",
+      "French"
+    ],
+    "specialties": [
+      "Family caregiver relief",
+      "Personal hygiene assistance",
+      "Emotional support"
+    ],
+    "bio": "Gabrielle is a highly experienced respite care aide whose nurturing spirit and professionalism bring comfort to families and clients across diverse communities."
+  },
+  "CG0053": {
+    "caregiver_id": "CG0053",
+    "name": "Oluwaseun Adeyemi",
+    "role": "Respite Care Aide",
+    "years_experience": 6,
+    "languages": [
+      "English",
+      "Yoruba"
+    ],
+    "specialties": [
+      "Family caregiver relief",
+      "Companionship",
+      "Light housekeeping"
+    ],
+    "bio": "Oluwaseun provides thoughtful respite care rooted in empathy and respect, creating a calm environment where clients feel safe and genuinely cared for."
+  },
+  "CG0054": {
+    "caregiver_id": "CG0054",
+    "name": "Mei-Ling Huang",
+    "role": "Respite Care Aide",
+    "years_experience": 5,
+    "languages": [
+      "English",
+      "Mandarin"
+    ],
+    "specialties": [
+      "Family caregiver relief",
+      "Medication reminders",
+      "Companionship"
+    ],
+    "bio": "Mei-Ling is a gentle and reliable respite care aide who brings bilingual warmth and careful attention to each client's unique daily needs."
+  },
+  "CG0055": {
+    "caregiver_id": "CG0055",
+    "name": "Elena Vasquez",
+    "role": "Respite Care Aide",
+    "years_experience": 5,
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "specialties": [
+      "Family caregiver relief",
+      "Personal hygiene assistance",
+      "Meal preparation"
+    ],
+    "bio": "Elena is a caring respite aide who ensures seamless support during family breaks, providing attentive personal care with warmth and genuine dedication."
+  },
+  "CG0056": {
+    "caregiver_id": "CG0056",
+    "name": "Abdi Mohamud",
+    "role": "Respite Care Aide",
+    "years_experience": 8,
+    "languages": [
+      "English",
+      "Somali"
+    ],
+    "specialties": [
+      "Family caregiver relief",
+      "Mobility support",
+      "Medication reminders"
+    ],
+    "bio": "Abdi is a thoughtful respite care aide who offers family caregiver relief, steady mobility support, and timely medication reminders to ensure consistent, quality care."
+  },
+  "CG0057": {
+    "caregiver_id": "CG0057",
+    "name": "Anh Nguyen",
+    "role": "Personal Care Aide",
+    "years_experience": 11,
+    "languages": [
+      "English",
+      "Vietnamese"
+    ],
+    "specialties": [
+      "Bathing and grooming",
+      "Medication reminders",
+      "Mobility support"
+    ],
+    "bio": "Anh is a highly experienced personal care aide whose dedication and bilingual skills make her a trusted partner in supporting clients' health and comfort."
+  },
+  "CG0058": {
+    "caregiver_id": "CG0058",
+    "name": "Sofia Kowalski",
+    "role": "Respite Care Aide",
+    "years_experience": 7,
+    "languages": [
+      "English",
+      "Polish"
+    ],
+    "specialties": [
+      "Family caregiver relief",
+      "Companionship",
+      "Light housekeeping"
+    ],
+    "bio": "Sofia offers reliable respite care with a friendly and professional touch, ensuring families can rest knowing their loved ones are well cared for."
+  },
+  "CG0059": {
+    "caregiver_id": "CG0059",
+    "name": "Marie-Claire Beaumont",
+    "role": "Respite Care Aide",
+    "years_experience": 14,
+    "languages": [
+      "English",
+      "French",
+      "Haitian Creole"
+    ],
+    "specialties": [
+      "Family caregiver relief",
+      "Safety monitoring",
+      "Emotional support"
+    ],
+    "bio": "Marie-Claire is a veteran respite care aide whose compassion and extensive experience provide unmatched comfort and reassurance to clients and their families alike."
+  },
+  "CG0060": {
+    "caregiver_id": "CG0060",
+    "name": "Ibrahim Keita",
+    "role": "Respite Care Aide",
+    "years_experience": 4,
+    "languages": [
+      "English",
+      "French"
+    ],
+    "specialties": [
+      "Family caregiver relief",
+      "Companionship",
+      "Meal preparation"
+    ],
+    "bio": "Ibrahim is a dedicated respite care aide who creates a supportive and joyful atmosphere, helping clients feel at ease while their families recharge."
+  },
+  "CG0061": {
+    "caregiver_id": "CG0061",
+    "name": "Fatima El-Amin",
+    "role": "Respite Care Aide",
+    "years_experience": 4,
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "specialties": [
+      "Family caregiver relief",
+      "Companionship",
+      "Light housekeeping"
+    ],
+    "bio": "Fatima provides compassionate respite and personal care, ensuring families feel supported and clients enjoy comfort and meaningful engagement every visit."
+  },
+  "CG0062": {
+    "caregiver_id": "CG0062",
+    "name": "Derek Sutherland",
+    "role": "Attendant Care Worker",
+    "years_experience": 5,
+    "languages": [
+      "English"
+    ],
+    "specialties": [
+      "Daily living assistance",
+      "Mobility support",
+      "Medication reminders"
+    ],
+    "bio": "Derek is a dependable attendant care worker who brings patience and genuine kindness to every home, helping clients maintain their independence with dignity."
+  },
+  "CG0063": {
+    "caregiver_id": "CG0063",
+    "name": "Yumi Tanaka",
+    "role": "Respite Care Aide",
+    "years_experience": 6,
+    "languages": [
+      "English",
+      "Japanese"
+    ],
+    "specialties": [
+      "Caregiver relief",
+      "Companionship",
+      "Meal preparation"
+    ],
+    "bio": "Yumi is a warm and attentive respite care aide who creates a calm, nurturing environment so families can rest knowing their loved ones are well cared for."
+  },
+  "CG0064": {
+    "caregiver_id": "CG0064",
+    "name": "Marcus Okafor",
+    "role": "Personal Care Aide",
+    "years_experience": 6,
+    "languages": [
+      "English",
+      "Igbo"
+    ],
+    "specialties": [
+      "Personal hygiene assistance",
+      "Mobility support",
+      "Vital signs monitoring"
+    ],
+    "bio": "Marcus combines professional skill with heartfelt empathy, delivering personal care that respects each client's preferences and promotes their overall well-being daily."
+  },
+  "CG0065": {
+    "caregiver_id": "CG0065",
+    "name": "Lucia Fernández-Reyes",
+    "role": "Attendant Care Worker",
+    "years_experience": 9,
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "specialties": [
+      "Daily living assistance",
+      "Respite support",
+      "Light housekeeping"
+    ],
+    "bio": "Lucia's extensive experience and bilingual abilities allow her to connect deeply with diverse clients, providing reliable attendant care with a cheerful, professional demeanor."
+  },
+  "CG0066": {
+    "caregiver_id": "CG0066",
+    "name": "Priya Nair",
+    "role": "Personal Care Aide",
+    "years_experience": 10,
+    "languages": [
+      "English",
+      "Malayalam",
+      "Hindi"
+    ],
+    "specialties": [
+      "Bathing and grooming",
+      "Medication reminders",
+      "Nutrition support"
+    ],
+    "bio": "Priya is a seasoned personal care aide whose gentle approach and multilingual communication skills help clients feel safe, respected, and genuinely cared for every day."
+  },
+  "CG0067": {
+    "caregiver_id": "CG0067",
+    "name": "Tomasz Kowalski",
+    "role": "Personal Care Aide",
+    "years_experience": 6,
+    "languages": [
+      "English",
+      "Polish"
+    ],
+    "specialties": [
+      "Personal hygiene assistance",
+      "Companionship",
+      "Mobility support"
+    ],
+    "bio": "Tomasz brings reliability and warmth to every assignment, ensuring clients receive thorough personal care while feeling comfortable and valued in their own homes."
+  },
+  "CG0068": {
+    "caregiver_id": "CG0068",
+    "name": "Monique Tremblay",
+    "role": "Respite Care Aide",
+    "years_experience": 7,
+    "languages": [
+      "English",
+      "French"
+    ],
+    "specialties": [
+      "Family caregiver relief",
+      "Emotional support",
+      "Safety monitoring"
+    ],
+    "bio": "Monique is a nurturing respite care aide who provides family caregiver relief, compassionate emotional support, and vigilant safety monitoring to keep clients safe and at ease."
+  },
+  "CG0069": {
+    "caregiver_id": "CG0069",
+    "name": "Ivan Petrov",
+    "role": "Attendant Care Worker",
+    "years_experience": 6,
+    "languages": [
+      "English",
+      "Russian"
+    ],
+    "specialties": [
+      "Daily living assistance",
+      "Respite support",
+      "Companionship"
+    ],
+    "bio": "Ivan offers steady, compassionate attendant care that empowers clients to maintain their routines and independence while feeling supported in every aspect of daily life."
+  },
+  "CG0070": {
+    "caregiver_id": "CG0070",
+    "name": "Keisha Browning",
+    "role": "Attendant Care Worker",
+    "years_experience": 7,
+    "languages": [
+      "English"
+    ],
+    "specialties": [
+      "Mobility support",
+      "Personal care assistance",
+      "Light housekeeping"
+    ],
+    "bio": "Keisha is a skilled attendant care worker known for her upbeat attitude and dedication to helping clients navigate daily tasks with confidence and comfort."
+  },
+  "CG0071": {
+    "caregiver_id": "CG0071",
+    "name": "Alejandra Ríos-Vega",
+    "role": "Personal Care Aide",
+    "years_experience": 6,
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "specialties": [
+      "Bathing and dressing",
+      "Medication reminders",
+      "Companionship"
+    ],
+    "bio": "Alejandra is a devoted personal care aide who assists with bathing and dressing, medication reminders, and warm companionship that makes every client feel truly valued."
+  },
+  "CG0072": {
+    "caregiver_id": "CG0072",
+    "name": "Ngozi Adeyemi",
+    "role": "Respite Care Aide",
+    "years_experience": 8,
+    "languages": [
+      "English",
+      "Yoruba"
+    ],
+    "specialties": [
+      "Caregiver relief",
+      "Personal care",
+      "Emotional support"
+    ],
+    "bio": "Ngozi is a compassionate respite care aide whose warmth and professionalism bring comfort to families and clients alike during every caregiving session she provides."
+  },
+  "CG0073": {
+    "caregiver_id": "CG0073",
+    "name": "Daniel Chung",
+    "role": "Personal Care Aide",
+    "years_experience": 5,
+    "languages": [
+      "English",
+      "Korean"
+    ],
+    "specialties": [
+      "Personal hygiene assistance",
+      "Mobility support",
+      "Meal preparation"
+    ],
+    "bio": "Daniel's calm demeanor and meticulous attention to detail make him a trusted personal care aide who consistently goes above and beyond for his clients."
+  },
+  "CG0074": {
+    "caregiver_id": "CG0074",
+    "name": "Gabriela Santos",
+    "role": "Personal Care Aide",
+    "years_experience": 5,
+    "languages": [
+      "English",
+      "Portuguese"
+    ],
+    "specialties": [
+      "Bathing and grooming",
+      "Companionship",
+      "Light housekeeping"
+    ],
+    "bio": "Gabriela is a caring and dependable personal care aide who treats every client like family, ensuring comfort, cleanliness, and genuine connection during each visit."
+  },
+  "CG0075": {
+    "caregiver_id": "CG0075",
+    "name": "Minh-Tuan Nguyen",
+    "role": "Respite Care Aide",
+    "years_experience": 8,
+    "languages": [
+      "English",
+      "Vietnamese"
+    ],
+    "specialties": [
+      "Family caregiver relief",
+      "Medication reminders",
+      "Safety monitoring"
+    ],
+    "bio": "Minh-Tuan is a highly experienced respite care aide whose patience and cultural sensitivity help families feel confident entrusting their loved ones to his care."
+  },
+  "CG0076": {
+    "caregiver_id": "CG0076",
+    "name": "Fernando Castillo",
+    "role": "Personal Care Aide",
+    "years_experience": 4,
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "specialties": [
+      "Personal hygiene assistance",
+      "Respite support",
+      "Companionship"
+    ],
+    "bio": "Fernando is a gentle personal care aide who provides respectful personal hygiene assistance, dependable respite support, and genuine companionship that puts clients at ease."
+  },
+  "CG0077": {
+    "caregiver_id": "CG0077",
+    "name": "Oluwaseun Bakare",
+    "role": "Respite Care Aide",
+    "years_experience": 8,
+    "languages": [
+      "English",
+      "Yoruba",
+      "French"
+    ],
+    "specialties": [
+      "Caregiver relief",
+      "Attendant support",
+      "Emotional companionship"
+    ],
+    "bio": "Oluwaseun is a multilingual respite care aide whose joyful energy and deep empathy create a supportive atmosphere that clients and their families truly appreciate."
+  },
+  "CG0078": {
+    "caregiver_id": "CG0078",
+    "name": "Hannah Lindström",
+    "role": "Personal Care Aide",
+    "years_experience": 4,
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "specialties": [
+      "Bathing and dressing",
+      "Mobility support",
+      "Meal preparation"
+    ],
+    "bio": "Hannah is a thoughtful and efficient personal care aide who prioritizes client dignity and comfort while delivering consistent, high-quality assistance in every home."
+  },
+  "CG0079": {
+    "caregiver_id": "CG0079",
+    "name": "Jean-Pierre Moreau",
+    "role": "Respite Care Aide",
+    "years_experience": 7,
+    "languages": [
+      "English",
+      "French"
+    ],
+    "specialties": [
+      "Family caregiver relief",
+      "Personal care",
+      "Companionship"
+    ],
+    "bio": "Jean-Pierre is a devoted respite care professional whose soothing manner and reliable service give families the confidence to take well-deserved breaks from caregiving duties."
+  },
+  "CG0080": {
+    "caregiver_id": "CG0080",
+    "name": "Sonia Kapoor",
+    "role": "Attendant Care Worker",
+    "years_experience": 7,
+    "languages": [
+      "English",
+      "Hindi",
+      "Punjabi"
+    ],
+    "specialties": [
+      "Daily living assistance",
+      "Medication reminders",
+      "Companionship"
+    ],
+    "bio": "Sonia is a versatile attendant care worker whose multicultural insight and caring personality help her build lasting trust with clients from all walks of life."
+  },
+  "CG0081": {
+    "caregiver_id": "CG0081",
+    "name": "Tariq Al-Rashid",
+    "role": "Attendant Care Worker",
+    "years_experience": 3,
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "specialties": [
+      "Daily living assistance",
+      "Respite support",
+      "Companionship"
+    ],
+    "bio": "Tariq brings genuine warmth and reliability to every home visit, ensuring clients feel supported, comfortable, and respected throughout their daily routines."
+  },
+  "CG0082": {
+    "caregiver_id": "CG0082",
+    "name": "Lucinda Ferreira",
+    "role": "Respite Care Aide",
+    "years_experience": 3,
+    "languages": [
+      "English",
+      "Portuguese"
+    ],
+    "specialties": [
+      "Family caregiver relief",
+      "Companionship",
+      "Light housekeeping"
+    ],
+    "bio": "Lucinda is a compassionate respite care specialist who provides families with much-needed breaks while keeping clients engaged and well cared for."
+  },
+  "CG0083": {
+    "caregiver_id": "CG0083",
+    "name": "Brenda Holloway",
+    "role": "Personal Care Aide",
+    "years_experience": 5,
+    "languages": [
+      "English"
+    ],
+    "specialties": [
+      "Personal hygiene assistance",
+      "Mobility support",
+      "Medication reminders"
+    ],
+    "bio": "Brenda is an experienced personal care aide who offers personal hygiene assistance, mobility support, and careful medication reminders with a kind and reassuring presence."
+  },
+  "CG0084": {
+    "caregiver_id": "CG0084",
+    "name": "Yumi Takahashi",
+    "role": "Attendant Care Worker",
+    "years_experience": 5,
+    "languages": [
+      "English",
+      "Japanese"
+    ],
+    "specialties": [
+      "Attendant care coordination",
+      "Respite support",
+      "Meal preparation"
+    ],
+    "bio": "Yumi provides thoughtful, detail-oriented attendant care with a calm demeanor that puts clients and their families at ease every single day."
+  },
+  "CG0085": {
+    "caregiver_id": "CG0085",
+    "name": "Roberto Medina",
+    "role": "Respite Care Aide",
+    "years_experience": 5,
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "specialties": [
+      "Family caregiver relief",
+      "Personal care",
+      "Emotional support"
+    ],
+    "bio": "Roberto's patient and upbeat nature makes him an outstanding respite care provider, ensuring seamless transitions for families and comforting routines for clients."
+  },
+  "CG0086": {
+    "caregiver_id": "CG0086",
+    "name": "Chinedu Eze",
+    "role": "Respite Care Aide",
+    "years_experience": 8,
+    "languages": [
+      "English",
+      "Igbo"
+    ],
+    "specialties": [
+      "Respite care planning",
+      "Companionship",
+      "Light housekeeping"
+    ],
+    "bio": "Chinedu is an organized respite care aide who specializes in respite care planning, friendly companionship, and light housekeeping to create a comfortable environment for clients."
+  },
+  "CG0087": {
+    "caregiver_id": "CG0087",
+    "name": "Elena Kowalski",
+    "role": "Respite Care Aide",
+    "years_experience": 4,
+    "languages": [
+      "English",
+      "Polish"
+    ],
+    "specialties": [
+      "Family caregiver support",
+      "Companionship",
+      "Safety monitoring"
+    ],
+    "bio": "Elena offers compassionate respite care with a gentle touch, allowing family caregivers to recharge while their loved ones remain in trusted hands."
+  },
+  "CG0088": {
+    "caregiver_id": "CG0088",
+    "name": "Marcus Chen-Williams",
+    "role": "Attendant Care Worker",
+    "years_experience": 7,
+    "languages": [
+      "English",
+      "Mandarin"
+    ],
+    "specialties": [
+      "Attendant care services",
+      "Mobility support",
+      "Personal hygiene assistance"
+    ],
+    "bio": "Marcus combines extensive attendant care experience with a naturally empathetic approach, helping clients navigate daily tasks with confidence and comfort."
+  },
+  "CG0089": {
+    "caregiver_id": "CG0089",
+    "name": "Priya Venkatesh",
+    "role": "Personal Care Aide",
+    "years_experience": 7,
+    "languages": [
+      "English",
+      "Tamil",
+      "Hindi"
+    ],
+    "specialties": [
+      "Personal hygiene assistance",
+      "Medication reminders",
+      "Mobility support"
+    ],
+    "bio": "Priya is a skilled personal care aide who treats every client like family, delivering attentive and culturally sensitive support with each visit."
+  },
+  "CG0090": {
+    "caregiver_id": "CG0090",
+    "name": "Catherine Dupont",
+    "role": "Respite Care Aide",
+    "years_experience": 8,
+    "languages": [
+      "English",
+      "French"
+    ],
+    "specialties": [
+      "Respite care coordination",
+      "Personal care",
+      "Companionship"
+    ],
+    "bio": "Catherine's calm professionalism and genuine kindness make her an invaluable resource for families seeking dependable, high-quality respite care for their loved ones."
+  },
+  "CG0091": {
+    "caregiver_id": "CG0091",
+    "name": "Fatimah Jibril",
+    "role": "Respite Care Aide",
+    "years_experience": 8,
+    "languages": [
+      "English",
+      "Hausa",
+      "Arabic"
+    ],
+    "specialties": [
+      "Family caregiver relief",
+      "Emotional support",
+      "Safety monitoring"
+    ],
+    "bio": "Fatimah is a deeply compassionate respite care professional who ensures families can step away knowing their loved ones are safe and content."
+  },
+  "CG0092": {
+    "caregiver_id": "CG0092",
+    "name": "Nikolai Petrov",
+    "role": "Respite Care Aide",
+    "years_experience": 9,
+    "languages": [
+      "English",
+      "Russian"
+    ],
+    "specialties": [
+      "Respite care planning",
+      "Companionship",
+      "Meal preparation"
+    ],
+    "bio": "Nikolai's steady presence and years of respite care experience give families peace of mind and clients a friendly, dependable companion at home."
+  },
+  "CG0093": {
+    "caregiver_id": "CG0093",
+    "name": "Gabriella Santos",
+    "role": "Attendant Care Worker",
+    "years_experience": 7,
+    "languages": [
+      "English",
+      "Spanish",
+      "Portuguese"
+    ],
+    "specialties": [
+      "Attendant care services",
+      "Personal care",
+      "Medication reminders"
+    ],
+    "bio": "Gabriella is a versatile caregiver known for her warm smile and unwavering commitment to helping clients live independently and with dignity each day."
+  },
+  "CG0094": {
+    "caregiver_id": "CG0094",
+    "name": "Akosua Boateng",
+    "role": "Respite Care Aide",
+    "years_experience": 9,
+    "languages": [
+      "English",
+      "Twi"
+    ],
+    "specialties": [
+      "Family caregiver relief",
+      "Personal care",
+      "Companionship"
+    ],
+    "bio": "Akosua is a warm respite care aide who provides family caregiver relief, attentive personal care, and uplifting companionship that brings comfort and joy to every visit."
+  },
+  "CG0095": {
+    "caregiver_id": "CG0095",
+    "name": "Siobhan O'Malley",
+    "role": "Respite Care Aide",
+    "years_experience": 4,
+    "languages": [
+      "English",
+      "Irish"
+    ],
+    "specialties": [
+      "Family caregiver support",
+      "Companionship",
+      "Light housekeeping"
+    ],
+    "bio": "Siobhan is a nurturing respite care aide whose cheerful energy and attentive listening skills bring comfort and reassurance to every household she visits."
+  },
+  "CG0096": {
+    "caregiver_id": "CG0096",
+    "name": "Thanh-Hai Pham",
+    "role": "Attendant Care Worker",
+    "years_experience": 5,
+    "languages": [
+      "English",
+      "Vietnamese"
+    ],
+    "specialties": [
+      "Attendant care coordination",
+      "Mobility support",
+      "Meal preparation"
+    ],
+    "bio": "Thanh-Hai is a skilled attendant care worker who coordinates attendant care services, provides reliable mobility support, and prepares wholesome meals tailored to each client's needs."
+  },
+  "CG0097": {
+    "caregiver_id": "CG0097",
+    "name": "Ingrid Johansson",
+    "role": "Respite Care Aide",
+    "years_experience": 8,
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "specialties": [
+      "Respite care planning",
+      "Emotional support",
+      "Safety monitoring"
+    ],
+    "bio": "Ingrid's calm and organized approach to respite care helps families feel confident that their loved ones are receiving compassionate, professional attention at all times."
+  },
+  "CG0098": {
+    "caregiver_id": "CG0098",
+    "name": "Adebayo Ogunleye",
+    "role": "Attendant Care Worker",
+    "years_experience": 7,
+    "languages": [
+      "English",
+      "Yoruba"
+    ],
+    "specialties": [
+      "Attendant care services",
+      "Personal hygiene assistance",
+      "Companionship"
+    ],
+    "bio": "Adebayo is a personable attendant care worker who delivers attentive care services, personal hygiene assistance, and meaningful companionship that helps clients feel respected and supported."
+  },
+  "CG0099": {
+    "caregiver_id": "CG0099",
+    "name": "Henrik Larsen",
+    "role": "Attendant Care Worker",
+    "years_experience": 10,
+    "languages": [
+      "English",
+      "Danish"
+    ],
+    "specialties": [
+      "Attendant care coordination",
+      "Mobility support",
+      "Medication reminders"
+    ],
+    "bio": "Henrik's decade of caregiving experience and calm, reassuring manner make him a trusted partner for clients who need dependable attendant care every day."
+  },
+  "CG0100": {
+    "caregiver_id": "CG0100",
+    "name": "Maria Cristina Reyes",
+    "role": "Respite Care Aide",
+    "years_experience": 10,
+    "languages": [
+      "English",
+      "Spanish",
+      "Tagalog"
+    ],
+    "specialties": [
+      "Family caregiver relief",
+      "Companionship",
+      "Personal care"
+    ],
+    "bio": "Maria Cristina is a highly experienced and multilingual caregiver whose joyful spirit and professionalism bring lasting comfort to every family she supports."
+  },
+  "CG0101": {
+    "caregiver_id": "CG0101",
+    "name": "Nneka Uzodinma",
+    "role": "Attendant Care Worker",
+    "years_experience": 6,
+    "languages": [
+      "English",
+      "Igbo"
+    ],
+    "specialties": [
+      "Mobility support",
+      "Daily living assistance",
+      "Companionship"
+    ],
+    "bio": "Nneka is a compassionate attendant care worker who provides mobility support, daily living assistance, and genuine companionship that empowers clients to thrive in their daily routines."
+  },
+  "CG0102": {
+    "caregiver_id": "CG0102",
+    "name": "Luciana Ferreira",
+    "role": "Personal Care Aide",
+    "years_experience": 7,
+    "languages": [
+      "English",
+      "Portuguese"
+    ],
+    "specialties": [
+      "Personal hygiene assistance",
+      "Medication reminders",
+      "Meal preparation"
+    ],
+    "bio": "Luciana is a compassionate caregiver who takes pride in delivering personalized care that honors each client's dignity and independence every single day."
+  },
+  "CG0103": {
+    "caregiver_id": "CG0103",
+    "name": "Erik Bergström",
+    "role": "Personal Care Aide",
+    "years_experience": 6,
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "specialties": [
+      "Bathing and grooming",
+      "Mobility support",
+      "Light housekeeping"
+    ],
+    "bio": "Erik is a thorough personal care aide who provides careful bathing and grooming assistance, steady mobility support, and light housekeeping to maintain a safe home environment."
+  },
+  "CG0104": {
+    "caregiver_id": "CG0104",
+    "name": "Priya Subramaniam",
+    "role": "Respite Care Aide",
+    "years_experience": 6,
+    "languages": [
+      "English",
+      "Tamil",
+      "Hindi"
+    ],
+    "specialties": [
+      "Family caregiver relief",
+      "Companionship",
+      "Medication reminders"
+    ],
+    "bio": "Priya provides reliable and nurturing respite care, giving family caregivers peace of mind while ensuring clients receive warm, attentive support."
+  },
+  "CG0105": {
+    "caregiver_id": "CG0105",
+    "name": "Sandra Muñoz-Reyes",
+    "role": "Personal Care Aide",
+    "years_experience": 8,
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "specialties": [
+      "Personal hygiene assistance",
+      "Chronic condition support",
+      "Meal preparation"
+    ],
+    "bio": "Sandra's dedication and experience shine through in every visit, where she provides expert personal care with genuine warmth and unwavering professionalism."
+  },
+  "CG0106": {
+    "caregiver_id": "CG0106",
+    "name": "Yusuf Al-Rashid",
+    "role": "Respite Care Aide",
+    "years_experience": 4,
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "specialties": [
+      "Family caregiver relief",
+      "Companionship",
+      "Light housekeeping"
+    ],
+    "bio": "Yusuf is a thoughtful and dependable caregiver who offers compassionate respite services, allowing families to recharge while their loved ones are well cared for."
+  },
+  "CG0107": {
+    "caregiver_id": "CG0107",
+    "name": "Thérèse Beaumont",
+    "role": "Respite Care Aide",
+    "years_experience": 5,
+    "languages": [
+      "English",
+      "French"
+    ],
+    "specialties": [
+      "Family caregiver relief",
+      "Emotional support",
+      "Safety monitoring"
+    ],
+    "bio": "Thérèse offers gentle, reliable respite care rooted in empathy, ensuring every client feels heard, comfortable, and genuinely valued during each visit."
+  },
+  "CG0108": {
+    "caregiver_id": "CG0108",
+    "name": "Jin-Ho Park",
+    "role": "Respite Care Aide",
+    "years_experience": 5,
+    "languages": [
+      "English",
+      "Korean"
+    ],
+    "specialties": [
+      "Family caregiver relief",
+      "Companionship",
+      "Mobility support"
+    ],
+    "bio": "Jin-Ho creates a reassuring atmosphere for clients and their families, blending cultural sensitivity with skilled respite care in every interaction."
+  },
+  "CG0109": {
+    "caregiver_id": "CG0109",
+    "name": "Elena Varga",
+    "role": "Personal Care Aide",
+    "years_experience": 4,
+    "languages": [
+      "English",
+      "Hungarian",
+      "Romanian"
+    ],
+    "specialties": [
+      "Personal hygiene assistance",
+      "Meal preparation",
+      "Medication reminders"
+    ],
+    "bio": "Elena approaches every client with kindness and professionalism, delivering attentive personal care that promotes comfort, safety, and a sense of well-being."
+  },
+  "CG0110": {
+    "caregiver_id": "CG0110",
+    "name": "Antoine Duplessis",
+    "role": "Personal Care Aide",
+    "years_experience": 3,
+    "languages": [
+      "English",
+      "French"
+    ],
+    "specialties": [
+      "Bathing and grooming",
+      "Companionship",
+      "Light housekeeping"
+    ],
+    "bio": "Antoine is a caring and reliable aide who brings positivity into every home, helping clients maintain their routines with gentle, respectful assistance."
+  },
+  "CG0111": {
+    "caregiver_id": "CG0111",
+    "name": "Fatima Ndiaye",
+    "role": "Respite Care Aide",
+    "years_experience": 10,
+    "languages": [
+      "English",
+      "French",
+      "Wolof"
+    ],
+    "specialties": [
+      "Family caregiver relief",
+      "Dementia care support",
+      "Safety monitoring"
+    ],
+    "bio": "With a decade of experience, Fatima is a trusted respite care professional whose calming presence and expert skills bring comfort to families and clients alike."
+  },
+  "CG0112": {
+    "caregiver_id": "CG0112",
+    "name": "Roberto Cisneros",
+    "role": "Personal Care Aide",
+    "years_experience": 6,
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "specialties": [
+      "Personal hygiene assistance",
+      "Mobility support",
+      "Meal preparation"
+    ],
+    "bio": "Roberto's warm personality and skilled hands make him a favorite among clients who rely on thoughtful, consistent personal care every day."
+  },
+  "CG0113": {
+    "caregiver_id": "CG0113",
+    "name": "Mei-Lin Chow",
+    "role": "Personal Care Aide",
+    "years_experience": 9,
+    "languages": [
+      "English",
+      "Cantonese",
+      "Mandarin"
+    ],
+    "specialties": [
+      "Chronic condition support",
+      "Medication reminders",
+      "Personal hygiene assistance"
+    ],
+    "bio": "Mei-Lin is a seasoned caregiver who delivers culturally sensitive personal care with exceptional attention to detail, compassion, and steadfast reliability."
+  },
+  "CG0114": {
+    "caregiver_id": "CG0114",
+    "name": "Olga Petrenko",
+    "role": "Personal Care Aide",
+    "years_experience": 5,
+    "languages": [
+      "English",
+      "Ukrainian",
+      "Russian"
+    ],
+    "specialties": [
+      "Bathing and grooming",
+      "Light housekeeping",
+      "Companionship"
+    ],
+    "bio": "Olga provides dependable personal care with a gentle touch, helping each client feel comfortable, respected, and supported throughout their daily activities."
+  },
+  "CG0115": {
+    "caregiver_id": "CG0115",
+    "name": "Kwame Adu-Gyamfi",
+    "role": "Attendant Care Worker",
+    "years_experience": 6,
+    "languages": [
+      "English",
+      "Twi"
+    ],
+    "specialties": [
+      "Daily living assistance",
+      "Mobility support",
+      "Safety monitoring"
+    ],
+    "bio": "Kwame excels at empowering clients to maintain independence through attentive attendant care, always bringing encouragement, patience, and a reassuring smile."
+  },
+  "CG0116": {
+    "caregiver_id": "CG0116",
+    "name": "Ingrid Sørensen",
+    "role": "Attendant Care Worker",
+    "years_experience": 8,
+    "languages": [
+      "English",
+      "Danish"
+    ],
+    "specialties": [
+      "Daily living assistance",
+      "Mobility support",
+      "Companionship"
+    ],
+    "bio": "Ingrid's extensive experience and genuine compassion make her an outstanding attendant care worker who consistently goes above and beyond for her clients."
+  },
+  "CG0117": {
+    "caregiver_id": "CG0117",
+    "name": "Carlos Jiménez",
+    "role": "Personal Care Aide",
+    "years_experience": 6,
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "specialties": [
+      "Personal hygiene assistance",
+      "Meal preparation",
+      "Medication reminders"
+    ],
+    "bio": "Carlos brings warmth and dedication to every visit, providing personal care that respects each client's preferences, routines, and overall sense of dignity."
+  },
+  "CG0118": {
+    "caregiver_id": "CG0118",
+    "name": "Véronique Deschamps",
+    "role": "Respite Care Aide",
+    "years_experience": 5,
+    "languages": [
+      "English",
+      "French"
+    ],
+    "specialties": [
+      "Family caregiver relief",
+      "Emotional support",
+      "Light housekeeping"
+    ],
+    "bio": "Véronique is a kindhearted respite care aide who offers family caregiver relief, compassionate emotional support, and light housekeeping to bring calm and order to the home."
+  },
+  "CG0119": {
+    "caregiver_id": "CG0119",
+    "name": "Tomoko Hayashi",
+    "role": "Respite Care Aide",
+    "years_experience": 6,
+    "languages": [
+      "English",
+      "Japanese"
+    ],
+    "specialties": [
+      "Family caregiver relief",
+      "Companionship",
+      "Medication reminders"
+    ],
+    "bio": "Tomoko provides compassionate respite care with meticulous attention to detail, ensuring every client feels safe, engaged, and genuinely cared for at home."
+  },
+  "CG0120": {
+    "caregiver_id": "CG0120",
+    "name": "Nikolai Brennan",
+    "role": "Respite Care Aide",
+    "years_experience": 7,
+    "languages": [
+      "English",
+      "Russian"
+    ],
+    "specialties": [
+      "Family caregiver relief",
+      "Safety monitoring",
+      "Companionship"
+    ],
+    "bio": "Nikolai is a steadfast and empathetic caregiver who provides exceptional respite services, building trust with families through consistent, high-quality care."
+  },
+  "CG0121": {
+    "caregiver_id": "CG0121",
+    "name": "Renata Oliveira",
+    "role": "Respite Care Aide",
+    "years_experience": 4,
+    "languages": [
+      "English",
+      "Portuguese"
+    ],
+    "specialties": [
+      "Family respite support",
+      "Companionship",
+      "Light housekeeping"
+    ],
+    "bio": "Renata brings a gentle, reassuring presence to every home, ensuring families feel supported and clients enjoy comfortable, dignified care throughout her visits."
+  },
+  "CG0122": {
+    "caregiver_id": "CG0122",
+    "name": "Anastasia Kuznetsova",
+    "role": "Respite Care Aide",
+    "years_experience": 5,
+    "languages": [
+      "English",
+      "Russian"
+    ],
+    "specialties": [
+      "Respite planning",
+      "Mobility support",
+      "Medication reminders"
+    ],
+    "bio": "Anastasia is a detail-oriented respite care aide who excels at respite planning, mobility support, and timely medication reminders to ensure seamless and consistent client care."
+  },
+  "CG0123": {
+    "caregiver_id": "CG0123",
+    "name": "Amina Diallo",
+    "role": "Respite Care Aide",
+    "years_experience": 7,
+    "languages": [
+      "English",
+      "French",
+      "Wolof"
+    ],
+    "specialties": [
+      "Emotional support",
+      "Personal hygiene assistance",
+      "Daily living activities"
+    ],
+    "bio": "Amina's warmth and cultural sensitivity make her a trusted partner for diverse families seeking compassionate, high-quality respite and personal care services."
+  },
+  "CG0124": {
+    "caregiver_id": "CG0124",
+    "name": "Marcus Whitfield",
+    "role": "Attendant Care Worker",
+    "years_experience": 6,
+    "languages": [
+      "English"
+    ],
+    "specialties": [
+      "Attendant care coordination",
+      "Mobility support",
+      "Grooming assistance"
+    ],
+    "bio": "Marcus is a reliable attendant care worker known for his patience and steady demeanor, helping clients maintain independence and confidence in their daily lives."
+  },
+  "CG0125": {
+    "caregiver_id": "CG0125",
+    "name": "Haruki Watanabe",
+    "role": "Personal Care Aide",
+    "years_experience": 9,
+    "languages": [
+      "English",
+      "Japanese"
+    ],
+    "specialties": [
+      "Personal hygiene assistance",
+      "Meal preparation",
+      "Mobility support"
+    ],
+    "bio": "Haruki is a dedicated personal care aide who provides respectful personal hygiene assistance, home-cooked meal preparation, and steady mobility support with patience and professionalism."
+  },
+  "CG0126": {
+    "caregiver_id": "CG0126",
+    "name": "Fatou Ndiaye",
+    "role": "Respite Care Aide",
+    "years_experience": 8,
+    "languages": [
+      "English",
+      "French"
+    ],
+    "specialties": [
+      "Family caregiver relief",
+      "Companionship",
+      "Light housekeeping"
+    ],
+    "bio": "Fatou is a compassionate respite care aide who brings joy, structure, and calm into every home, allowing families to rest knowing their loved ones are safe."
+  },
+  "CG0127": {
+    "caregiver_id": "CG0127",
+    "name": "Sean O'Brien",
+    "role": "Respite Care Aide",
+    "years_experience": 5,
+    "languages": [
+      "English"
+    ],
+    "specialties": [
+      "Respite support",
+      "Medication reminders",
+      "Emotional companionship"
+    ],
+    "bio": "Sean's easygoing nature and dependable care style make him a favorite among families who need reliable respite support and genuine companionship for their loved ones."
+  },
+  "CG0128": {
+    "caregiver_id": "CG0128",
+    "name": "Lucia Fernández",
+    "role": "Personal Care Aide",
+    "years_experience": 4,
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "specialties": [
+      "Bathing and dressing assistance",
+      "Nutrition support",
+      "Companionship"
+    ],
+    "bio": "Lucia combines professional skill with heartfelt compassion, ensuring every client she serves feels respected, comfortable, and genuinely cared for in their own home."
+  },
+  "CG0129": {
+    "caregiver_id": "CG0129",
+    "name": "Folake Adewale",
+    "role": "Personal Care Aide",
+    "years_experience": 10,
+    "languages": [
+      "English",
+      "Yoruba"
+    ],
+    "specialties": [
+      "Personal care planning",
+      "Medication reminders",
+      "Mobility assistance"
+    ],
+    "bio": "Folake is a proactive personal care aide who specializes in personal care planning, reliable medication reminders, and mobility assistance that helps clients maintain their independence confidently."
+  },
+  "CG0130": {
+    "caregiver_id": "CG0130",
+    "name": "Bao-Tran Le",
+    "role": "Respite Care Aide",
+    "years_experience": 5,
+    "languages": [
+      "English",
+      "Vietnamese"
+    ],
+    "specialties": [
+      "Respite care coordination",
+      "Light housekeeping",
+      "Companionship"
+    ],
+    "bio": "Bao-Tran is a cheerful respite care aide who coordinates respite care with precision, keeps homes tidy, and offers heartfelt companionship that brightens every client's day."
+  },
+  "CG0131": {
+    "caregiver_id": "CG0131",
+    "name": "Gabrielle Laurent",
+    "role": "Respite Care Aide",
+    "years_experience": 6,
+    "languages": [
+      "English",
+      "French"
+    ],
+    "specialties": [
+      "Family caregiver relief",
+      "Emotional support",
+      "Daily living activities"
+    ],
+    "bio": "Gabrielle's gentle manner and professional dedication make her an invaluable respite care aide, offering families consistent support and clients a comforting daily routine."
+  },
+  "CG0132": {
+    "caregiver_id": "CG0132",
+    "name": "Layla Mansour",
+    "role": "Respite Care Aide",
+    "years_experience": 7,
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "specialties": [
+      "Respite planning",
+      "Mobility support",
+      "Grooming assistance"
+    ],
+    "bio": "Layla is a gentle respite care aide who provides thoughtful respite planning, dependable mobility support, and careful grooming assistance to help clients feel their very best."
+  },
+  "CG0133": {
+    "caregiver_id": "CG0133",
+    "name": "Astrid Nyström",
+    "role": "Respite Care Aide",
+    "years_experience": 6,
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "specialties": [
+      "Respite support",
+      "Medication reminders",
+      "Meal preparation"
+    ],
+    "bio": "Astrid is a reliable respite care aide who offers compassionate respite support, consistent medication reminders, and nutritious meal preparation to promote each client's overall well-being."
+  },
+  "CG0134": {
+    "caregiver_id": "CG0134",
+    "name": "Carlos Mendoza",
+    "role": "Attendant Care Worker",
+    "years_experience": 6,
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "specialties": [
+      "Attendant care services",
+      "Mobility assistance",
+      "Personal hygiene support"
+    ],
+    "bio": "Carlos is a dependable attendant care worker whose positive attitude and strong work ethic help clients feel empowered and comfortable throughout their care experience."
+  },
+  "CG0135": {
+    "caregiver_id": "CG0135",
+    "name": "Gurpreet Dhillon",
+    "role": "Personal Care Aide",
+    "years_experience": 7,
+    "languages": [
+      "English",
+      "Hindi",
+      "Punjabi"
+    ],
+    "specialties": [
+      "Personal hygiene assistance",
+      "Companionship",
+      "Nutrition guidance"
+    ],
+    "bio": "Gurpreet is a caring personal care aide who provides dignified personal hygiene assistance, genuine companionship, and practical nutrition guidance to support each client's health and happiness."
+  },
+  "CG0136": {
+    "caregiver_id": "CG0136",
+    "name": "Elena Petrescu",
+    "role": "Respite Care Aide",
+    "years_experience": 7,
+    "languages": [
+      "English",
+      "Romanian"
+    ],
+    "specialties": [
+      "Caregiver relief",
+      "Medication management",
+      "Emotional companionship"
+    ],
+    "bio": "Elena's dedication to quality respite care has earned her the trust of many families, who value her reliability, compassion, and attentive approach to every visit."
+  },
+  "CG0137": {
+    "caregiver_id": "CG0137",
+    "name": "Kofi Amponsah",
+    "role": "Respite Care Aide",
+    "years_experience": 5,
+    "languages": [
+      "English",
+      "Twi"
+    ],
+    "specialties": [
+      "Respite care",
+      "Light housekeeping",
+      "Companionship"
+    ],
+    "bio": "Kofi is a friendly respite care aide who delivers dependable respite care, light housekeeping, and joyful companionship that creates a welcoming and comfortable atmosphere for clients."
+  },
+  "CG0138": {
+    "caregiver_id": "CG0138",
+    "name": "Andrzej Zieliński",
+    "role": "Attendant Care Worker",
+    "years_experience": 4,
+    "languages": [
+      "English",
+      "Polish"
+    ],
+    "specialties": [
+      "Attendant care",
+      "Mobility support",
+      "Daily routine assistance"
+    ],
+    "bio": "Andrzej is a committed attendant care worker who provides skilled mobility support, structured daily routine assistance, and attentive care that helps clients navigate each day confidently."
+  },
+  "CG0139": {
+    "caregiver_id": "CG0139",
+    "name": "David Chen",
+    "role": "Respite Care Aide",
+    "years_experience": 3,
+    "languages": [
+      "English",
+      "Mandarin"
+    ],
+    "specialties": [
+      "Respite support",
+      "Companionship",
+      "Light meal preparation"
+    ],
+    "bio": "David is a kind and attentive respite care aide who provides families with dependable relief while ensuring clients enjoy engaging, comfortable, and safe interactions."
+  },
+  "CG0140": {
+    "caregiver_id": "CG0140",
+    "name": "Roseline Jean-Baptiste",
+    "role": "Respite Care Aide",
+    "years_experience": 6,
+    "languages": [
+      "English",
+      "French",
+      "Creole"
+    ],
+    "specialties": [
+      "Family respite planning",
+      "Emotional support",
+      "Medication reminders"
+    ],
+    "bio": "Roseline is a supportive respite care aide who excels at family respite planning, compassionate emotional support, and careful medication reminders to ensure holistic, dependable client care."
+  }
+}

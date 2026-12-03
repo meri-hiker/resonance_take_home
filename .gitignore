@@ -9,6 +9,15 @@ Resonance - graduate preparation data/claim_processing_results.csv
 Resonance - graduate preparation exercise.docx
 Resonance - graduate preparation exercise - setup and guidance.pdf
 Resonance - graduate preparation data/payers/
+Resonance - graduate preparation data/Task_README.md
+Resonance - graduate preparation data/billing_basics.md
+Resonance - graduate preparation data/denial_codes.md
+
+# --- App state created by using the web app ---
+claims_assistant/*.db
+claims_assistant/*.db-journal
+claims_assistant/*.db-wal
+claims_assistant/*.db-shm
 
 # --- Secrets ---
 API_Key.txt
