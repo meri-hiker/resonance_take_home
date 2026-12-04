@@ -315,7 +315,8 @@ async function renderCaregiverVisit(profile) {
   }
 
   function visitForm(inAt, outAt) {
-    const patientList = h("datalist", { id: "patients" }, profile.patients.map((p) => h("option", { value: p })));
+    const patientList = h("datalist", { id: "patients" }, profile.patients.map((p) => h("option", { value: p.patient_id, label: `Agency ${p.agency_id}` })));
+    const agencyOf = Object.fromEntries(profile.patients.map((p) => [p.patient_id, p.agency_id]));
     const errorBox = h("div", { "aria-live": "assertive" });
     const submit = h("button", { class: "btn", type: "submit" }, "Send visit to agency");
     const f = {
@@ -331,6 +332,15 @@ async function renderCaregiverVisit(profile) {
         CONFIG.verification_statuses.map((s) => h("option", { value: s }, s.replace(/_/g, " ").replace(/^./, (c) => c.toUpperCase())))),
     };
     const field = (key, label, hint, extra) => h("div", { class: extra }, h("label", { for: f[key].id }, label), f[key], hint ? h("p", { class: "hint" }, hint) : null);
+    const patientHint = h("p", { class: "hint", id: "patient-hint", "aria-live": "polite" },
+      profile.patients.length ? "Choose a patient you have visited, or type an ID. The visit goes to that patient's agency." : "Type the patient's ID. The visit goes to that patient's agency.");
+    f.patient_id.setAttribute("aria-describedby", "patient-hint");
+    f.patient_id.addEventListener("input", () => {
+      const agency = agencyOf[f.patient_id.value.trim()];
+      patientHint.textContent = agency
+        ? `${f.patient_id.value.trim()} is with agency ${agency}. The visit will be sent there.`
+        : "Choose a patient you have visited, or type an ID. The visit goes to that patient's agency.";
+    });
 
     const form = h("form", { class: "card", novalidate: true, "aria-labelledby": "visit-h" },
       h("h2", { id: "visit-h" }, "Visit details"),
@@ -339,7 +349,7 @@ async function renderCaregiverVisit(profile) {
       h("div", { class: "field-grid" },
         field("visit_id", "Visit ID", "A number is given when you send the visit."),
         field("caregiver_id", "Caregiver ID", "Filled in for you."),
-        field("patient_id", "Patient ID", profile.patients.length ? "Choose a patient you have visited, or type an ID." : "Type the patient's ID."),
+        h("div", null, h("label", { for: f.patient_id.id }, "Patient ID"), f.patient_id, patientHint),
         field("service_code", "Service code"),
         field("clock_in", "Clock in"),
         field("clock_out", "Clock out"),
@@ -397,11 +407,29 @@ const agencyState = { agency: null, tab: "visits", expandedClaim: null, newClaim
 async function renderAgency() {
   document.title = "Agency · Claim Assistant";
   setNav("Agency admin");
-  agencyState.agency = store.get("agency") || CONFIG.agencies[0];
-  if (!CONFIG.agencies.includes(agencyState.agency)) agencyState.agency = CONFIG.agencies[0];
+  let waiting = await api("/agencies/summary");
+  agencyState.agency = store.get("agency");
+  if (!CONFIG.agencies.includes(agencyState.agency)) {
+    // First visit: open the agency that has visits waiting, if any.
+    agencyState.agency = CONFIG.agencies.find((a) => waiting[a] > 0) || CONFIG.agencies[0];
+  }
 
-  const select = h("select", { id: "agency-select" }, CONFIG.agencies.map((a) => h("option", { value: a, selected: a === agencyState.agency }, a)));
-  select.addEventListener("change", () => { agencyState.agency = select.value; store.set("agency", select.value); agencyState.expandedClaim = null; agencyState.newClaim = null; loadAll(); });
+  const select = h("select", { id: "agency-select" });
+  const notice = h("div", { "aria-live": "polite" });
+  function drawAgencyPicker() {
+    select.replaceChildren(...CONFIG.agencies.map((a) =>
+      h("option", { value: a, selected: a === agencyState.agency }, waiting[a] ? `${a} · ${waiting[a]} visit${waiting[a] === 1 ? "" : "s"} to bill` : a)));
+    const elsewhere = CONFIG.agencies.filter((a) => a !== agencyState.agency && waiting[a] > 0);
+    notice.replaceChildren(...elsewhere.map((a) =>
+      h("div", { class: "form-note", style: "margin:0 0 1rem" },
+        `${waiting[a]} visit${waiting[a] === 1 ? " is" : "s are"} waiting at ${a}. `,
+        h("button", { class: "link-button", type: "button", onclick: () => { select.value = a; select.dispatchEvent(new Event("change")); } }, `Switch to ${a}`))));
+  }
+  select.addEventListener("change", () => {
+    agencyState.agency = select.value; store.set("agency", select.value);
+    agencyState.expandedClaim = null; agencyState.newClaim = null; agencyState.tab = "visits";
+    loadAll();
+  });
 
   const tabsEl = h("div", { class: "tabs", role: "tablist", "aria-label": "Agency workspace" });
   const panel = h("div", { role: "tabpanel", id: "agency-panel", tabindex: "-1" });
@@ -413,7 +441,7 @@ async function renderAgency() {
         h("p", { class: "lede" }, "Turn caregiver visits into claims. The Assistant checks each one and says whether it is likely to be paid.")),
       h("div", { style: "min-width:12rem" }, h("label", { for: "agency-select" }, "Agency"), select)
     ),
-    tabsEl, panel, dialogHost
+    notice, tabsEl, panel, dialogHost
   );
 
   const data = { visits: [], claims: [], history: null };
@@ -459,7 +487,8 @@ async function renderAgency() {
   async function loadAll() {
     panel.replaceChildren(h("p", { class: "empty" }, "Loading…"));
     const a = encodeURIComponent(agencyState.agency);
-    [data.visits, data.claims, data.history] = await Promise.all([api(`/agencies/${a}/visits`), api(`/agencies/${a}/claims`), api(`/agencies/${a}/history`)]);
+    [data.visits, data.claims, data.history, waiting] = await Promise.all([api(`/agencies/${a}/visits`), api(`/agencies/${a}/claims`), api(`/agencies/${a}/history`), api("/agencies/summary")]);
+    drawAgencyPicker();
     drawTabs();
     drawPanel();
   }

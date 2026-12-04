@@ -31,13 +31,13 @@ Then open http://127.0.0.1:8000.
 
 Files:
 
-| File | Purpose |
-|---|---|
-| `workflow.py` | The code from `Claim_processing_workflow.ipynb`, moved into a module (three small marked edits for file paths and the API key). If you change the notebook logic, copy it here too. |
-| `explain.py` | Plain-language meaning and suggested fix for each denial code |
-| `data.py`, `store.py`, `app.py` | Data loading, SQLite storage of visits and checked claims (`app_state.db`, not in git), Flask routes |
-| `static/` | The front end (HTML, CSS, JavaScript; no build step) |
-| `generate_caregiver_profiles.py` | One-off script that asked Claude for fictional profiles, saved in `caregiver_profiles.json` |
+| File                                  | Purpose                                                                                                                                                                               |
+| ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `workflow.py`                       | The code from `Claim_processing_workflow.ipynb`, moved into a module (three small marked edits for file paths and the API key). If you change the notebook logic, copy it here too. |
+| `explain.py`                        | Plain-language meaning and suggested fix for each denial code                                                                                                                         |
+| `data.py`, `store.py`, `app.py` | Data loading, SQLite storage of visits and checked claims (`app_state.db`, not in git), Flask routes                                                                                |
+| `static/`                           | The front end (HTML, CSS, JavaScript; no build step)                                                                                                                                  |
+| `generate_caregiver_profiles.py`    | One-off script that asked Claude for fictional profiles, saved in `caregiver_profiles.json`                                                                                         |
 
 Only PY01 (Northwind) claims are checked, as in the notebook. The API key is read from `ANTHROPIC_API_KEY` or `API_Key.txt`.
 

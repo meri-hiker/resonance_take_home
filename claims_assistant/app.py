@@ -133,7 +133,9 @@ def caregiver(caregiver_id):
     match = next((c for c in data.caregiver_directory() if c["caregiver_id"] == caregiver_id), None)
     if not match:
         raise ApiError("Unknown caregiver.", 404)
-    return jsonify({**match, "patients": data.caregiver_patients(caregiver_id)})
+    owners = data.patient_agency()
+    patients = [{"patient_id": p, "agency_id": owners.get(p)} for p in data.caregiver_patients(caregiver_id)]
+    return jsonify({**match, "patients": patients})
 
 
 @app.get("/api/caregivers/<caregiver_id>/visits")
@@ -170,6 +172,16 @@ def submit_visit():
 
 
 # ---------- agency: visits and claim drafts ----------
+
+@app.get("/api/agencies/summary")
+def agencies_summary():
+    """Visits still waiting for a claim, per agency, so admins can see where caregivers' visits landed."""
+    waiting = {a: 0 for a in data.agency_ids()}
+    for v in store.visits():
+        if not v["claim_id"] and v["agency_id"] in waiting:
+            waiting[v["agency_id"]] += 1
+    return jsonify(waiting)
+
 
 def check_agency(agency_id):
     if agency_id not in data.agency_ids():
