@@ -222,7 +222,8 @@ function renderRoute() { route(); }
 async function renderCaregiverVisit(profile) {
   setNav(profile.name);
   const id = profile.caregiver_id;
-  const keyIn = `clockIn:${id}`, keyOut = `clockOut:${id}`;
+  const keyIn = `clockIn:${id}`, keyOut = `clockOut:${id}`, keyAdded = `clockAdded:${id}`; // keyAdded: demo minutes added on top of real time
+  const addedMinutes = () => Number(store.get(keyAdded)) || 0;
 
   const container = h("div", { class: "stack" });
   const recent = h("div");
@@ -282,7 +283,7 @@ async function renderCaregiverVisit(profile) {
           h("p", { class: "clock__state" }, "You are not clocked in"),
           h("p", { class: "clock__time", "aria-hidden": "true" }, "00:00:00"),
           h("p", { class: "clock__since" }, "Clock in when you arrive at the patient's home."),
-          h("button", { class: "btn btn--large", type: "button", onclick: () => { store.set(keyIn, String(Date.now())); store.set(keyOut, null); flash.replaceChildren(); drawClock(); announce("Clocked in."); } }, "Clock in")
+          h("button", { class: "btn btn--large", type: "button", onclick: () => { store.set(keyIn, String(Date.now())); store.set(keyOut, null); store.set(keyAdded, null); flash.replaceChildren(); drawClock(); announce("Clocked in."); } }, "Clock in")
         )
       );
       return;
@@ -291,20 +292,30 @@ async function renderCaregiverVisit(profile) {
     if (!outAt) {
       const time = h("p", { class: "clock__time", role: "timer", "aria-label": "Time on this visit" });
       const tick = () => {
-        const s = Math.max(0, Math.floor((Date.now() - inAt) / 1000));
+        const s = Math.max(0, Math.floor((Date.now() - inAt) / 1000) + addedMinutes() * 60);
         time.textContent = `${pad(Math.floor(s / 3600))}:${pad(Math.floor(s / 60) % 60)}:${pad(s % 60)}`;
       };
       tick();
       const timer = setInterval(tick, 1000);
       onLeave(() => clearInterval(timer));
       const since = new Date(inAt);
+      const addedNote = h("p", { class: "hint", "aria-live": "polite", style: "margin:0.5rem 0 0" });
+      const showAdded = () => { addedNote.textContent = addedMinutes() ? `Demo: ${addedMinutes()} minutes added to this visit.` : ""; };
+      showAdded();
+      const addTime = h("button", { class: "btn btn--secondary btn--large", type: "button", onclick: () => {
+        store.set(keyAdded, String(addedMinutes() + 15)); tick(); showAdded();
+        announce(`15 minutes added. ${addedMinutes()} minutes added in total.`);
+      } }, "+15 minutes");
       container.append(
         h("section", { class: "card clock clock--active", "aria-labelledby": "clock-h" },
           h("h2", { id: "clock-h", class: "visually-hidden" }, "Visit clock"),
           h("p", { class: "clock__state" }, "Visit in progress"),
           time,
           h("p", { class: "clock__since" }, `Clocked in at ${pad(since.getHours())}:${pad(since.getMinutes())}`),
-          h("button", { class: "btn btn--large", type: "button", onclick: () => { clearInterval(timer); store.set(keyOut, String(Date.now())); drawClock(); announce("Clocked out. Fill in the visit details."); } }, "Clock out")
+          addedNote,
+          h("div", { class: "form-actions", style: "justify-content:center;margin-top:1rem" },
+            addTime,
+          h("button", { class: "btn btn--large", type: "button", onclick: () => { clearInterval(timer); store.set(keyOut, String(Date.now() + addedMinutes() * 60000)); drawClock(); announce("Clocked out. Fill in the visit details."); } }, "Clock out"))
         )
       );
       return;
@@ -358,7 +369,7 @@ async function renderCaregiverVisit(profile) {
       errorBox,
       h("div", { class: "form-actions" },
         h("button", { class: "btn btn--secondary", type: "button", onclick: () => {
-          if (confirm("Discard this visit? The clock times will be lost.")) { store.set(keyIn, null); store.set(keyOut, null); drawClock(); }
+          if (confirm("Discard this visit? The clock times will be lost.")) { store.set(keyIn, null); store.set(keyOut, null); store.set(keyAdded, null); drawClock(); }
         } }, "Discard visit"),
         submit)
     );
@@ -378,7 +389,7 @@ async function renderCaregiverVisit(profile) {
       submit.textContent = "Sending…";
       try {
         const visit = await api("/visits", { method: "POST", body });
-        store.set(keyIn, null); store.set(keyOut, null);
+        store.set(keyIn, null); store.set(keyOut, null); store.set(keyAdded, null);
         flash.replaceChildren(h("div", { class: "success", role: "status" },
           `Visit ${visit.visit_id} for ${visit.patient_id} was sent to agency ${visit.agency_id}. The agency will turn it into a claim.`));
         announce(`Visit ${visit.visit_id} sent.`);
